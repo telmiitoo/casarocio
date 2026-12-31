@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Casa de alquiler vacacional en El Rocío, Huelva. Alojamiento de charme con patio andaluz, chimenea y acceso a Doñana.">
+    <meta name="keywords" content="alquiler vacacional, casa rural, El Rocío, Doñana, Huelva, turismo rural">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Casa Rocío · El Rocío, Huelva">
+    <meta property="og:description" content="Alojamiento de charme en el corazón del Rocío. Patio andaluz, chimenea, Doñana a pie.">
+    <meta property="og:image" content="images/og-cover.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Casa Rocío · Alquiler vacacional en El Rocío, Huelva</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- WhatsApp flotante -->
+    <a href="https://wa.me/34600000000?text=Hola,%20me%20interesa%20alquilar%20la%20casa%20en%20El%20Roc%C3%ADo.%20%C2%BFPod%C3%A9is%20darme%20informaci%C3%B3n%3F" target="_blank" rel="noopener" class="fab fab--whatsapp" aria-label="WhatsApp: consultar disponibilidad">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.466-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.454.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.227 1.36.194 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378 3.43 3.43 0 0 1-.998-2.591c-.036-.377.075-.82.347-1.167.272-.347.57-.82.715-1.075l.004-.005 1.082-1.264 3.305 2.125.007.003c.482.312.882.88 1.048 1.425.198.617.173 1.413-.149 1.971-.203.372-.58.679-.941.878l-1.264.555-.755 1.64c-.273.61-.546 1.265-.718 1.681-.198.446-.421.88-.68 1.289-.272.41-.644.689-1.016.813-.417.148-1.016.173-1.39.074z"/></svg>
+    </a>
+
+    <!-- Cursor personalizado (solo desktop) -->
+    <div class="cursor" aria-hidden="true">
+        <div class="cursor__dot"></div>
+        <div class="cursor__ring"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header__inner">
+            <a href="#inicio" class="header__logo" aria-label="Casa Rocío - Inicio">
+                <span class="header__logo-mark" aria-hidden="true"></span>
+                <span class="header__logo-text">Casa Rocío</span>
+            </a>
+            <nav class="header__nav" aria-label="Navegación principal">
+                <a href="#casa" class="header__link">La casa</a>
+                <a href="#galeria" class="header__link">Galería</a>
+                <a href="#entorno" class="header__link">Entorno</a>
+                <a href="#contacto" class="header__link header__link--cta">Reservar</a>
+            </nav>
+            <button class="header__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+                <span class="header__toggle-line" aria-hidden="true"></span>
+            </button>
+        </div>
+        <div class="header__mobile" id="mobileMenu" aria-hidden="true">
+            <a href="#casa" class="header__mobile-link">La casa</a>
+            <a href="#galeria" class="header__mobile-link">Galería</a>
+            <a href="#entorno" class="header__mobile-link">Entorno</a>
+            <a href="#contacto" class="header__mobile-link header__mobile-link--cta">Reservar</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero__media" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1518780664697-55e3ad9ab336?w=1920&q=85" alt="" class="hero__image" loading="eager">
+            <div class="hero__overlay"></div>
+        </div>
+        <div class="hero__content" data-reveal>
+            <p class="hero__eyebrow" data-reveal-delay="100">Alojamiento de charme · El Rocío</p>
+            <h1 id="hero-title" class="hero__title" data-reveal-delay="200">Casa Rocío</h1>
+            <p class="hero__subtitle" data-reveal-delay="300">Puerta de Doñana · Huelva</p>
+            <a href="#contacto" class="btn btn--hero" data-reveal-delay="400">Consultar disponibilidad</a>
+        </div>
+        <div class="hero__scroll" aria-hidden="true" data-reveal-delay="600">
+            <span>Desplázate para ver más</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24">
+                <path d="M19 12l-7 7-7-7"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- La casa -->
+    <section class="casa" id="casa" aria-labelledby="casa-title">
+        <div class="container">
+            <header class="section-head" data-reveal>
+                <span class="section-head__tag">La casa</span>
+                <h2 id="casa-title" class="section-head__title">Donde el tiempo se posa</h2>
+            </header>
+            <div class="casa-grid">
+                <div class="casa__essence" data-reveal>
+                    <p class="casa__lead">
+                        Paredes encaladas a la cal viva. Vigas de pino tea recuperadas. Suelo de barro cocido a mano.
+                        El olor a jazmín en el patio al atardecer. El crepitar de la chimenea en enero.
+                    </p>
+                    <p class="casa__body">
+                        Hemos conservado el alma de la casa rociera —su silencio, su frescor, su luz— y añadido solo
+                        lo imprescindible para el confort actual. Sin ruido visual. Sin concesiones.
+                    </p>
+                    <ul class="casa__highlights" aria-label="Características principales">
+                        <li class="casa__highlight" data-reveal-stagger>
+                            <span class="casa__highlight-num">01</span>
+                            <div>
+                                <strong>3 dormitorios · 6 plazas</strong>
+                                <span>Matrimonio + 2 individuales</span>
+                            </div>
+                        </li>
+                        <li class="casa__highlight" data-reveal-stagger>
+                            <span class="casa__highlight-num">02</span>
+                            <div>
+                                <strong>2 baños completos</strong>
+                                <span>Ducha de obra, grifería vintage</span>
+                            </div>
+                        </li>
+                        <li class="casa__highlight" data-reveal-stagger>
+                            <span class="casa__highlight-num">03</span>
+                            <div>
+                                <strong>Patio andaluz privado</strong>
+                                <span>Porche, macetas, cena bajo estrellas</span>
+                            </div>
+                        </li>
+                        <li class="casa__highlight" data-reveal-stagger>
+                            <span class="casa__highlight-num">04</span>
+                            <div>
+                                <strong>Chimenea de leña · A/C · WiFi fibra</strong>
+                                <span>Confort real, todo el año</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="casa__gallery" aria-label="Galería de la casa" data-reveal>
+                    <figure class="gallery-item gallery-item--main" data-reveal-stagger>
+                        <img src="https://images.unsplash.com/photo-1518780664697-55e3ad9ab336?w=1200&q=85" alt="Fachada principal encalada con buganvilla" loading="lazy" width="1200" height="1500">
+                    </figure>
+                    <div class="gallery-pair" data-reveal-stagger>
+                        <figure class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=85" alt="Patio andaluz con porche de madera y macetas de geranios" loading="lazy" width="800" height="1000">
+                        </figure>
+                        <figure class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=85" alt="Salón con chimenea de obra, vigas vistas y sofás de lino" loading="lazy" width="800" height="1000">
+                        </figure>
+                    </div>
+                    <div class="gallery-pair" data-reveal-stagger>
+                        <figure class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=85" alt="Cocina de autor con encimeras de piedra, fuegos gas y menaje de cobre" loading="lazy" width="800" height="1000">
+                        </figure>
+                        <figure class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1560448204-603b3fc33ddc?w=800&q=85" alt="Dormitorio principal con cama de matrimonio, cabecero de forja, ropa de lino" loading="lazy" width="800" height="1000">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="galeria" id="galeria" aria-labelledby="galeria-title">
+        <div class="container">
+            <header class="section-head section-head--center" data-reveal>
+                <span class="section-head__tag">Galería</span>
+                <h2 id="galeria-title" class="section-head__title">Rincón a rincón</h2>
+            </header>
+            <div class="galeria-grid" data-reveal>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1518780664697-55e3ad9ab336?w=800&q=85" alt="Fachada" loading="lazy">
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=85" alt="Patio" loading="lazy">
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=85" alt="Salón" loading="lazy">
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=85" alt="Cocina" loading="lazy">
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1560448204-603b3fc33ddc?w=800&q=85" alt="Dormitorio" loading="lazy">
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=85" alt="Detalle" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Entorno -->
+    <section class="entorno" id="entorno" aria-labelledby="entorno-title">
+        <div class="container">
+            <header class="section-head" data-reveal>
+                <span class="section-head__tag">Entorno</span>
+                <h2 id="entorno-title" class="section-head__title">A pie de todo lo que importa</h2>
+            </header>
+            <div class="entorno-grid">
+                <div class="entorno__map" data-reveal>
+                    <div class="map-wrapper">
+                        <div class="map-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48" aria-hidden="true">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <p>Ubicación exacta</p>
+                            <span class="map-placeholder__hint">El Rocío, Huelva</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="entorno__info" data-reveal>
+                    <ul class="entorno__distances" aria-label="Distancias desde la casa">
+                        <li data-reveal-stagger>
+                            <span class="entorno__icon" aria-hidden="true">🏛️</span>
+                            <div>
+                                <strong>Ermita del Rocío</strong>
+                                <span>3 min caminando</span>
+                            </div>
+                        </li>
+                        <li data-reveal-stagger>
+                            <span class="entorno__icon" aria-hidden="true">🌳</span>
+                            <div>
+                                <strong>Parque Nacional de Doñana</strong>
+                                <span>7 min al Centro de Visitantes</span>
+                            </div>
+                        </li>
+                        <li data-reveal-stagger>
+                            <span class="entorno__icon" aria-hidden="true">🐎</span>
+                            <div>
+                                <strong>Yeguada / Llanos</strong>
+                                <span>5 min · caballos marismeños</span>
+                            </div>
+                        </li>
+                        <li data-reveal-stagger>
+                            <span class="entorno__icon" aria-hidden="true">🍽️</span>
+                            <div>
+                                <strong>Restaurantes &amp; tiendas</strong>
+                                <span>2–4 min · artesanía, tapeo</span>
+                            </div>
+                        </li>
+                        <li data-reveal-stagger>
+                            <span class="entorno__icon" aria-hidden="true">🏖️</span>
+                            <div>
+                                <strong>Matalascañas / Mazagón</strong>
+                                <span>15 min en coche · playas vírgenes</span>
+                            </div>
+                        </li>
+                        <li data-reveal-stagger>
+                            <span class="entorno__icon" aria-hidden="true">✈️</span>
+                            <div>
+                                <strong>Sevilla / Aeropuerto</strong>
+                                <span>55 min · autopista directa</span>
+                            </div>
+                        </li>
+                    </ul>
+                    <p class="entorno__note" data-reveal>
+                        <em>Calle tranquila del casco histórico. Parking gratuito en la misma vía.
+                        Check-in autónomo con cerradura inteligente: llegas a tu hora, sin esperas.</em>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contacto" id="contacto" aria-labelledby="contacto-title">
+        <div class="container">
+            <div class="contacto-grid">
+                <div class="contacto__info" data-reveal>
+                    <header class="section-head">
+                        <span class="section-head__tag">Reserva</span>
+                        <h2 id="contacto-title" class="section-head__title">Hablemos de tus fechas</h2>
+                    </header>
+                    <p class="contacto__lead">
+                        No publicamos calendario ni precios: cada estancia es distinta.
+                        Escríbenos cuándo vienes, cuántos sois y qué buscáis.
+                    </p>
+                    <div class="contacto__channels" data-reveal-stagger>
+                        <a href="https://wa.me/34600000000" target="_blank" rel="noopener" class="channel channel--whatsapp" aria-label="WhatsApp">
+                            <svg class="channel__icon" viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.466-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.454.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.227 1.36.194 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378 3.43 3.43 0 0 1-.998-2.591c-.036-.377.075-.82.347-1.167.272-.347.57-.82.715-1.075l.004-.005 1.082-1.264 3.305 2.125.007.003c.482.312.882.88 1.048 1.425.198.617.173 1.413-.149 1.971-.203.372-.58.679-.941.878l-1.264.555-.755 1.64c-.273.61-.546 1.265-.718 1.681-.198.446-.421.88-.68 1.289-.272.41-.644.689-1.016.813-.417.148-1.016.173-1.39.074z"/></svg>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <span>Respuesta en minutos</span>
+                            </div>
+                        </a>
+                        <a href="mailto:info@casarocio.es" class="channel channel--email" aria-label="Email">
+                            <svg class="channel__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <div>
+                                <strong>Email</strong>
+                                <span>info@casarocio.es</span>
+                            </div>
+                        </a>
+                        <a href="tel:+34600000000" class="channel channel--phone" aria-label="Teléfono">
+                            <svg class="channel__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <div>
+                                <strong>Teléfono</strong>
+                                <span>+34 600 00 00 00</span>
+                            </div>
+                        </a>
+                    </div>
+                    <dl class="contacto__details" data-reveal-stagger>
+                        <div>
+                            <dt>Llegada</dt>
+                            <dd>Desde 16:00 (autónomo)</dd>
+                        </div>
+                        <div>
+                            <dt>Salida</dt>
+                            <dd>Hasta 11:00</dd>
+                        </div>
+                        <div>
+                            <dt>Mascotas</dt>
+                            <dd>Bienvenidas (consultar)</dd>
+                        </div>
+                        <div>
+                            <dt>Fianza</dt>
+                            <dd>150 € (reembolsable)</dd>
+                        </div>
+                    </dl>
+                </div>
+                <form class="contacto__form" id="contactForm" action="https://formspree.io/f/tu-id-aqui" method="POST" data-reveal>
+                    <input type="hidden" name="_subject" value="Nueva consulta · Casa Rocío">
+                    <input type="hidden" name="_next" value="/gracias.html">
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="nombre" class="form-label">Nombre *</label>
+                            <input type="text" id="nombre" name="nombre" class="form-input" required autocomplete="name" placeholder=" ">
+                        </div>
+                        <div class="form-field">
+                            <label for="email" class="form-label">Email *</label>
+                            <input type="email" id="email" name="email" class="form-input" required autocomplete="email" placeholder=" ">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="entrada" class="form-label">Entrada *</label>
+                            <input type="date" id="entrada" name="entrada" class="form-input" required autocomplete="off">
+                        </div>
+                        <div class="form-field">
+                            <label for="salida" class="form-label">Salida *</label>
+                            <input type="date" id="salida" name="salida" class="form-input" required autocomplete="off">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="huespedes" class="form-label">Huéspedes *</label>
+                            <select id="huespedes" name="huespedes" class="form-input" required>
+                                <option value="" disabled selected>Selecciona</option>
+                                <option value="1">1 persona</option>
+                                <option value="2">2 personas</option>
+                                <option value="3">3 personas</option>
+                                <option value="4">4 personas</option>
+                                <option value="5">5 personas</option>
+                                <option value="6">6 personas (máx.)</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="telefono" class="form-label">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" class="form-input" autocomplete="tel" placeholder=" ">
+                        </div>
+                    </div>
+                    <div class="form-field form-field--full">
+                        <label for="mensaje" class="form-label">Cuéntanos tu viaje</label>
+                        <textarea id="mensaje" name="mensaje" class="form-input form-textarea" rows="4" placeholder="Fechas flexibles, niños, mascota, ocasión especial..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--form">
+                        <span class="btn__text">Enviar consulta</span>
+                        <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                    <p class="form-disclaimer">Al enviar aceptas nuestra política de privacidad. No hacemos spam.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="privacidad" role="contentinfo">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#inicio" class="footer__logo" aria-label="Casa Rocío - Inicio">
+                        <span class="footer__logo-mark" aria-hidden="true"></span>
+                        Casa Rocío
+                    </a>
+                    <p class="footer__tagline">Charme andaluz en el corazón del Rocío</p>
+                </div>
+                <nav class="footer__nav" aria-label="Enlaces legales">
+                    <a href="#privacidad">Política de privacidad</a>
+                    <a href="#privacidad">Aviso legal</a>
+                    <a href="#privacidad">Cookies</a>
+                </nav>
+                <div class="footer__contact">
+                    <a href="https://wa.me/34600000000" target="_blank" rel="noopener">WhatsApp</a>
+                    <a href="mailto:info@casarocio.es">Email</a>
+                    <a href="tel:+34600000000">Teléfono</a>
+                </div>
+            </div>
+            <p class="footer__copy">© 2025 Casa Rocío. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

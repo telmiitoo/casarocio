@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Gracias · Casa Rocío</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+        :root{--lino:#faf8f5;--lino-2:#f3efe9;--arena:#e8dfd4;--arena-2:#dcccc0;--terracota:#c46a3e;--terracota-2:#a85834;--terracota-3:#e89d7a;--oliva:#5d6b3a;--oliva-2:#4a5530;--oliva-3:#8a9a6b;--carbon:#1a1816;--carbon-2:#2d2a27;--carbon-3:#5a5550;--blanco:#fff;--font-display:'Cormorant Garamond',serif;--font-ui:'DM Sans',sans-serif;--fs-xs:.75rem;--fs-sm:.875rem;--fs-base:1rem;--fs-lg:1.125rem;--fs-xl:1.375rem;--fs-2xl:1.75rem;--fs-3xl:2.5rem;--fs-4xl:3.5rem;--sp-1:.25rem;--sp-2:.5rem;--sp-3:.75rem;--sp-4:1rem;--sp-5:1.5rem;--sp-6:2rem;--sp-8:3rem;--rad-full:9999px;--tb:300ms cubic-bezier(.25,.46,.45,.94);--sh-xl:0 24px 48px rgba(26,24,22,.12),0 8px 16px rgba(26,24,22,.06)}
+        @media(min-width:640px){:root{--fs-4xl:4.5rem}}
+        html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+        body{font-family:var(--font-ui);font-size:var(--fs-base);line-height:1.75;color:var(--carbon);background:linear-gradient(135deg,var(--lino) 0%,var(--lino-2) 100%);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:var(--sp-10) var(--sp-4);text-align:center}
+        .gracias-container{max-width:480px}
+        .gracias-icon{width:96px;height:96px;margin:0 auto var(--sp-6);background:linear-gradient(135deg,var(--terracota),var(--oliva));border-radius:var(--rad-full);display:flex;align-items:center;justify-content:center;box-shadow:var(--sh-xl);animation:graciasPop .7s cubic-bezier(.25,.46,.45,.94)}
+        @keyframes graciasPop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+        .gracias-icon svg{width:44px;height:44px;color:var(--blanco)}
+        .gracias-title{font-family:var(--font-display);font-size:var(--fs-4xl);font-weight:700;color:var(--carbon);margin-bottom:var(--sp-3);letter-spacing:-.02em;line-height:1.15}
+        .gracias-text{font-size:var(--fs-lg);color:var(--carbon-2);line-height:1.7;margin-bottom:var(--sp-8)}
+        .btn--gracias{display:inline-flex;align-items:center;gap:var(--sp-2);padding:var(--sp-3) var(--sp-6);background:var(--carbon);color:var(--blanco);font-weight:600;font-size:var(--fs-sm);text-transform:uppercase;letter-spacing:.06em;border-radius:var(--rad-full);transition:all var(--tb);text-decoration:none}
+        .btn--gracias:hover{background:var(--carbon-2);transform:translateY(-2px);box-shadow:0 12px 32px rgba(26,24,22,.15)}
+        .gracias-whatsapp{margin-top:var(--sp-5)}
+        .gracias-whatsapp a{display:inline-flex;align-items:center;gap:var(--sp-2);padding:var(--sp-3) var(--sp-5);background:#25D366;color:var(--blanco);font-weight:600;font-size:var(--fs-sm);border-radius:var(--rad-full);transition:all var(--tb);text-decoration:none}
+        .gracias-whatsapp a:hover{background:#1ea952;transform:translateY(-2px);box-shadow:0 8px 24px rgba(37,211,102,.4)}
+        .gracias-note{margin-top:var(--sp-6);font-size:var(--fs-xs);color:var(--carbon-3)}
+    </style>
+</head>
+<body>
+    <div class="gracias-container">
+        <div class="gracias-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </div>
+        <h1 class="gracias-title">Consulta enviada</h1>
+        <p class="gracias-text">Gracias por interesarte en Casa Rocío. Te responderemos en pochas horas con disponibilidad, precio cerrado y todos los detalles.</p>
+        <a href="index.html" class="btn--gracias">Volver a la web</a>
+        <div class="gracias-whatsapp">
+            <a href="https://wa.me/34600000000" target="_blank" rel="noopener">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.466-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.454.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.227 1.36.194 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378 3.43 3.43 0 0 1-.998-2.591c-.036-.377.075-.82.347-1.167.272-.347.57-.82.715-1.075l.004-.005 1.082-1.264 3.305 2.125.007.003c.482.312.882.88 1.048 1.425.198.617.173 1.413-.149 1.971-.203.372-.58.679-.941.878l-1.264.555-.755 1.64c-.273.61-.546 1.265-.718 1.681-.198.446-.421.88-.68 1.289-.272.41-.644.689-1.016.813-.417.148-1.016.173-1.39.074z"/></svg>
+                Hablar por WhatsApp
+            </a>
+        </div>
+        <p class="gracias-note">Si no ves nuestra respuesta, revisa tu carpeta de spam.</p>
+    </div>
+</body>
+</html>
